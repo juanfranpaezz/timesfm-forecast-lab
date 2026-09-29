@@ -1,0 +1,11 @@
+# Pinned on 2026-09-29 (Python 3.13, Windows). CPU-only torch: the PyPI Windows wheel is CPU-only;
+# on Linux install with:  pip install -r requirements.txt --extra-index-url https://download.pytorch.org/whl/cpu
+timesfm[torch]==3.0.2
+torch==2.14.0
+statsforecast==2.1.1
+pandas==2.3.3
+matplotlib==3.11.2
+pytest==9.1.1
+numpy==2.5.3
+huggingface_hub==2.0.0
+safetensors==0.8.0

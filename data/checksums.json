@@ -1,0 +1,13 @@
+{
+  "ETTh1.csv": {
+    "sha256": "f18de3ad269cef59bb07b5438d79bb3042d3be49bdeecf01c1cd6d29695ee066",
+    "bytes": 2589657,
+    "rows": 17420,
+    "first_timestamp": "2016-07-01 00:00:00",
+    "last_timestamp": "2018-06-26 19:00:00",
+    "url": "https://raw.githubusercontent.com/zhouhaoyi/ETDataset/main/ETT-small/ETTh1.csv",
+    "license": "CC BY-ND 4.0 (https://github.com/zhouhaoyi/ETDataset/blob/main/LICENSE)",
+    "citation": "Zhou, H. et al. (2021). Informer: Beyond Efficient Transformer for Long Sequence Time-Series Forecasting. AAAI 2021.",
+    "downloaded_utc": "2026-09-29T20:36:22+00:00"
+  }
+}

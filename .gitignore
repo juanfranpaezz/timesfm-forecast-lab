@@ -1,0 +1,17 @@
+# virtual environment
+.venv/
+
+# raw data: ETTh1 is CC BY-ND 4.0 (no derivatives); it is downloaded by
+# scripts/download_data.py and never redistributed from this repository
+data/raw/
+
+# caches
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hf_cache/
+*.egg-info/
+build/
+dist/

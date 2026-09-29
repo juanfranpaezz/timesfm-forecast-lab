@@ -1,0 +1,16 @@
+[project]
+name = "tfmlab"
+version = "0.1.0"
+description = "Zero-shot TimesFM vs classical baselines on an hourly energy series, rolling-origin backtest"
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [{ name = "Juan Francisco Paez" }]
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-ra"
+markers = [
+    "slow: loads the TimesFM checkpoint (first run downloads it from the Hugging Face Hub)",
+]

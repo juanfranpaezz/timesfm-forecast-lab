@@ -1,0 +1,23 @@
+{
+  "finished_utc": "2026-09-29T20:48:00+00:00",
+  "wall_seconds": 315.3,
+  "n_origins": 20,
+  "context_len": 1024,
+  "horizons": [
+    24,
+    168
+  ],
+  "step_hours": 72,
+  "season_length": 24,
+  "n_boot": 5000,
+  "seed": 0,
+  "target": "OT",
+  "checkpoint": "google/timesfm-2.5-200m-pytorch",
+  "first_origin": "2018-04-23 20:00:00",
+  "last_origin": "2018-06-19 20:00:00",
+  "python": "3.13.2",
+  "torch": "2.14.0+cpu",
+  "cuda_available": false,
+  "timesfm": "3.0.2",
+  "statsforecast": "2.1.1"
+}
